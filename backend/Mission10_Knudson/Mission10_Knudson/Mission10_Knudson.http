@@ -1,0 +1,6 @@
+@Mission10_Knudson_HostAddress = http://localhost:5116
+
+GET {{Mission10_Knudson_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
